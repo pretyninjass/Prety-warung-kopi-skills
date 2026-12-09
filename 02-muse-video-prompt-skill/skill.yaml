@@ -1,0 +1,5 @@
+name: "muse_video_prompt"
+title: "Muse Video Prompt"
+description: "Prompt, generate, stitch, and frame-check Muse video clips into one long episode, adapted for Warung Kopi Prety."
+category: "Work and knowledge"
+include_in_prompt: false

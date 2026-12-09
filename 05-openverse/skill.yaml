@@ -1,0 +1,5 @@
+name: "openverse_media"
+title: "Openverse Media"
+description: "Find free Creative Commons music, sound effects, and images for Warung Kopi Prety episodes via the Openverse API."
+category: "Work and knowledge"
+include_in_prompt: false

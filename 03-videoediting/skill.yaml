@@ -1,0 +1,5 @@
+name: "videoediting"
+title: "Video Editing with ffmpeg"
+description: "Edit vertical video with ffmpeg: cut by speech, grade, burn word-level subtitles, and assemble Reels."
+category: "Work and knowledge"
+include_in_prompt: false

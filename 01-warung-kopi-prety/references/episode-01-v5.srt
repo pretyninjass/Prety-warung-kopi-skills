@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:04,500
+PRETY: Hari ini warung kopi Prety resmi buka!
+
+2
+00:00:05,000 --> 00:00:07,000
+RIAN: Mbak, pesen kopi satu.
+
+3
+00:00:07,000 --> 00:00:09,500
+PRETY: Manis? Panas? Dingin? Maunya apa?
+
+4
+00:00:10,000 --> 00:00:12,500
+PRETY: Aduh, gula kebanyakan, es kebanyakan!
+
+5
+00:00:12,500 --> 00:00:14,500
+RIAN: Mbak, itu kopi apa es teh?
+
+6
+00:00:15,000 --> 00:00:16,000
+VIO: Meong!
+
+7
+00:00:16,000 --> 00:00:19,500
+PRETY: Vio, bau kopinya sampai bangun kamu ya?
+
+8
+00:00:20,000 --> 00:00:22,000
+PRETY: Gimana? Enak nggak?
+
+9
+00:00:22,000 --> 00:00:24,500
+RIAN: Hmm...
+
+10
+00:00:25,000 --> 00:00:28,000
+RIAN: Enak, Mbak! Yang penting yang bikinnya Prety.
+
+11
+00:00:28,000 --> 00:00:29,500
+PRETY: Beneran? Yeay!
+
+12
+00:00:30,000 --> 00:00:32,500
+MBAK SARI: Prety, nyicip dulu dong, gratis kan?
+
+13
+00:00:32,500 --> 00:00:34,500
+BUDI: Kopi pahit satu, Mbak!
+
+14
+00:00:35,000 --> 00:00:39,500
+PRETY: Besok jualan apa? A kopi gula aren, B es kopi susu. Vote di komen!

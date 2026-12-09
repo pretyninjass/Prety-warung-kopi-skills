@@ -12,7 +12,7 @@
 - Never change a character's hair, outfit, or animal companion to match another series.
 - Replace placeholder handles with the real follower handles the user gives you for that episode.
 
-- Prety, owner of the coffee stall, handle @prety.kopi. Young woman with long wavy reddish-brown hair, brown eyes, black crop top, silver chain necklace, silver headphones around her neck, blue jeans. She is the narrator, with a relaxed female voiceover in casual Indonesian.
+- Prety, owner of the coffee stall, handle @prety.kopi. Young woman with long wavy reddish-brown hair, brown eyes, black crop top, silver chain necklace, silver headphones around her neck, blue jeans. She speaks in dialogue with the other characters, with a relaxed female voice in casual Indonesian. She is NOT a narrator who talks alone for the whole episode.
 - Vio, the glowing purple cat and stall mascot, handle @vio.kucingungu. Small purple cat that glows softly, always on Prety's shoulder or asleep on the cashier counter. Vio does not speak. Vio's reactions are the punchline.
 - Rian, first customer, handle @rian_ngojol. Delivery driver in a green shirt, helmet in hand, always in a hurry and thirsty.
 - Mbak Sari, neighbour, handle @sari_gorengan. Sells fried snacks at the stall next door and likes to taste coffee for free.
@@ -21,7 +21,7 @@
 
 ## Visual style
 
-- Make bright 2D cartoon animation in vertical 9:16, with warm colors, wooden tables, warm hanging lights, and coffee steam.
+- Make bright 3D animation, Pixar-style, detailed, cinematic lighting, in vertical 9:16, with warm colors, wooden tables, warm hanging lights, and coffee steam. Never use 2D anime style.
 - Use a small Indonesian coffee stall on a street corner, not a boarding house and not a dollhouse cutaway.
 - Add large burned-in Indonesian subtitles, a big title card at the end, and an episode badge.
 - Keep the reference series in mind for format only. That series is @kosburatmi, titled KOS BU RATMI. Its narrator Bu Ratmi wears a purple dress with yellow spots and pink hair rollers, her husband Pak Darto wears a white shirt and green sarong, and their cat Satkos is orange. Do not reuse those names, that setting, that dress, or that orange cat in this series.
@@ -42,10 +42,12 @@
 
 ## Episode format
 
-- Make one episode 30 to 45 seconds long, in four scenes.
-- Give each scene a time range, a voiceover line from Prety, a copy-paste image or video prompt, and a simple camera move.
-- Scene 1 is the setup and the hook. Scene 2 introduces the customer and the problem. Scene 3 is the funny failed attempt. Scene 4 is the warm ending and the title card WARUNG KOPI PRETY, EPISODE NN.
-- Write the voiceover in first person, casual Indonesian, as if Prety is talking to a customer.
+- Make one episode 30 to 60 seconds long, in 12 shots of 5 seconds each (60 seconds total).
+- This is DIALOGUE, not narration. One shot = one speaker = one short sentence (max 8 words), so the line finishes in 5 seconds.
+- Camera is a close-up ONLY on the person speaking. The other person must NOT be in the frame, otherwise the AI will move the wrong mouth. AI video can only lip-sync one face per clip.
+- Give each shot a time range, one dialogue line with the speaker's name, a copy-paste image or video prompt, and a simple camera move.
+- Use the 12-shot structure in `references/episode-01.md` as the model: setup, customer arrives, funny failed attempt, tasting, warm ending, busy stall, then the title card WARUNG KOPI PRETY, EPISODE NN.
+- Write dialogue in casual Indonesian, with a different voice per character, and put the speaker's name in the subtitle (PRETY / RIAN / MBAK SARI / BUDI / DIMAS).
 - End every episode with an A versus B vote in the caption, so the winner becomes the next episode.
 
 ## Caption template
@@ -58,17 +60,18 @@
 
 - Ask the user for the episode number, the winning vote from the last episode, and any new follower handles to add.
 - If the user gives no winner, ask for it before writing the script. Do not invent a winner.
-- Build the four scenes from that winner, keep every character description unchanged, and update the counters from the last episode.
-- Deliver the script, the four prompts, and the caption in one file, and attach or link that file in the same reply.
+- Build the 12 shots from that winner, keep every character description unchanged, and update the counters from the last episode.
+- Deliver the script, the 12 prompts, and the caption in one file, and attach or link that file in the same reply.
 - Save the episode file as `warung-kopi-prety-episode-NN.md` in the workspace, so the next episode can continue from it.
 
 ## Generate the video without wasting credits
 
-- Generate one scene as one 5 second clip first, never a 10 second clip on the first try.
+- Generate one shot as one 5 second clip first, never a 10 second clip on the first try. A 10 second clip makes Prety's face change more easily.
 - Use image to video in Kling, or text to video in Flow or Muse video when available, with the Prety avatar image as the first frame reference when the tool supports it.
-- Generate Scene 1 first. Continue only when the character looks consistent.
-- If Prety's face changes, regenerate that scene with the same prompt. Do not rewrite the prompt to fix a bad generation.
-- Plan four clips of 5 seconds for one episode.
+- Generate Shot 1 first. Continue only when the character looks consistent.
+- Chain shots: use the last frame of the previous shot as the first frame of the next shot, plus the Prety avatar image as reference.
+- If Prety's face changes, regenerate that shot with the same prompt. Do not rewrite the prompt to fix a bad generation.
+- Plan 12 clips of 5 seconds for one episode (60 seconds total). Generate in batches of 6, because of the 6-video-per-message limit.
 
 ## Available connectors
 
